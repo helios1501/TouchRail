@@ -1,0 +1,293 @@
+* {
+  box-sizing: border-box;
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+body {
+  margin: 0;
+  background: #090b0e;
+  color: #f4f6fa;
+  font:
+    600 15px -apple-system,
+    system-ui,
+    sans-serif;
+}
+main,
+center {
+  position: fixed;
+  inset: 0;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+center {
+  justify-content: center;
+}
+header,
+nav,
+section,
+footer,
+aside,
+article,
+button {
+  display: flex;
+  gap: 8px;
+}
+header,
+button,
+article {
+  align-items: center;
+}
+small {
+  font: 11px monospace;
+  color: #b9ff76;
+}
+header b {
+  margin-left: auto;
+  color: #b8c3d5;
+}
+time {
+  margin: 0 6px 0 12px;
+}
+button,
+article,
+aside div {
+  background: #1d2129;
+  border: 1px solid #313640;
+  color: inherit;
+  border-radius: 14px;
+}
+button,
+article {
+  justify-content: center;
+  flex-direction: column;
+  flex: 1;
+}
+button {
+  font: 500 12px system-ui;
+  padding: 0;
+  cursor: pointer;
+}
+button:active,
+button[aria-label="play"] {
+  background: #b9ff76;
+  color: #101410;
+}
+button[aria-label="play"]:active {
+  background: white;
+}
+nav {
+  height: 18%;
+  min-height: 52px;
+}
+nav svg {
+  color: #bcc3ff;
+}
+section {
+  flex: 1;
+  min-height: 0;
+}
+article {
+  background:
+    radial-gradient(circle, #363c48 0.8px, transparent 1px) 0 0/15px 15px,
+    #12151b;
+  touch-action: none;
+  color: #9da7b7;
+}
+article:active {
+  border-color: #b9ff76;
+}
+span {
+  font-size: 12px;
+  font-weight: 400;
+}
+aside {
+  width: 31%;
+  flex-direction: column;
+}
+aside div,
+footer {
+  flex: 1;
+}
+aside div {
+  padding: 6px 12px;
+  font: 12px monospace;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: center;
+  gap: 4px;
+}
+meter {
+  grid-column: span 2;
+  width: 100%;
+  height: 8px;
+}
+meter::-webkit-meter-optimum-value {
+  background: #b9ff76;
+}
+@media (max-height: 340px) {
+  main {
+    padding: 6px;
+    gap: 5px;
+  }
+  aside {
+    gap: 4px;
+  }
+  button {
+    gap: 3px;
+  }
+  aside div {
+    padding: 2px 10px;
+  }
+}
+@media (orientation: portrait) {
+  section {
+    flex-direction: column;
+  }
+  aside {
+    width: 100%;
+    height: 210px;
+  }
+  nav {
+    height: 70px;
+  }
+  button {
+    font-size: 10px;
+  }
+}
+.back {
+  flex: none;
+  height: 40px;
+  align-items: center;
+  justify-content: space-between;
+}
+.back button {
+  flex: none;
+  flex-direction: row;
+  padding: 8px 12px;
+  height: 40px;
+}
+.scroll {
+  overflow: auto;
+  min-height: 0;
+  flex: 1;
+  padding: 3px 0 10px;
+  color: #dce2f2;
+  overflow-wrap: anywhere;
+}
+.scroll button,
+input,
+select,
+textarea {
+  font: 500 14px system-ui;
+  color: white;
+  background: #1b2029;
+  border: 1px solid #333942;
+  border-radius: 11px;
+  padding: 10px;
+  margin: 3px;
+  min-height: 42px;
+  max-width: 98%;
+  accent-color: #b9ff76;
+}
+.scroll button {
+  display: inline-flex;
+  vertical-align: middle;
+}
+textarea {
+  display: block;
+  width: 98%;
+  height: 85px;
+}
+input[type="number"] {
+  width: 100px;
+}
+input[type="range"] {
+  padding: 0;
+  vertical-align: middle;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+}
+.grid button {
+  height: clamp(58px, 22vh, 115px);
+  margin: 0;
+}
+.grid svg {
+  color: #b9ff76;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+.row input {
+  flex: 1;
+  min-width: 60px;
+}
+.row b {
+  width: 24%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+header b,
+nav button {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+pre {
+  white-space: pre-wrap;
+  background: #10171b;
+  border-radius: 12px;
+  padding: 12px;
+  font: 13px/1.5 monospace;
+  user-select: text;
+  -webkit-user-select: text;
+}
+.accent {
+  background: #b9ff76;
+  color: #12160e;
+}
+em {
+  color: #ff747a;
+}
+article {
+  position: relative;
+}
+article:before,
+article:after {
+  content: "";
+  position: absolute;
+  height: 35%;
+  border-left: 3px solid #424950;
+  left: 11px;
+}
+article:after {
+  left: auto;
+  right: 11px;
+}
+@media (max-width: 500px) {
+  nav {
+    overflow-x: auto;
+  }
+  nav button {
+    min-width: 70px;
+  }
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .scroll input,
+  textarea {
+    font-size: 16px;
+  }
+  header {
+    font-size: 12px;
+  }
+}

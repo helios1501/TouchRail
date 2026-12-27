@@ -1,0 +1,8 @@
+{
+  "name": "touchrail-runtime",
+  "private": true,
+  "dependencies": {
+    "node-win-x64": "24.24.0",
+    "@koromix/koffi-win32-x64": "3.5.1"
+  }
+}

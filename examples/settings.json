@@ -1,0 +1,16 @@
+{
+  "clipboard": false,
+  "docker": false,
+  "model": "llama3.2",
+  "plugins": ["uptime.mjs"],
+  "projects": [{
+    "name": "API",
+    "dir": "C:\\dev\\api",
+    "open": [["explorer.exe","C:\\dev\\api"],["wt.exe","-d","C:\\dev\\api"]],
+    "actions": {
+      "test": ["node.exe","--test"],
+      "build": ["node.exe","node_modules/vite/bin/vite.js","build"],
+      "compose": ["docker.exe","compose","up","-d"]
+    }
+  }]
+}

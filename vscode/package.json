@@ -1,0 +1,1 @@
+{"name":"touchrail","publisher":"localdev","displayName":"TouchRail","version":"0.2.0","engines":{"vscode":"^1.85.0"},"activationEvents":["onStartupFinished"],"main":"./extension.cjs","capabilities":{"untrustedWorkspaces":{"supported":false}}}

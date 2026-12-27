@@ -1,0 +1,12 @@
+node_modules/
+dist/
+TouchRail/
+vscode/extension.cjs
+extra.txt
+*.log
+.env*
+*.key
+*.pfx
+*.pem
+*.exe
+*.zip
